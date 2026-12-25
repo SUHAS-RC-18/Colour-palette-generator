@@ -41,16 +41,16 @@
 ## 📸 Screenshots
 
 ### Home Page
-![ColourCraft Home Page](assets/images/homepage.png)
+![ColourCraft Home Page](colour-palette-generator/assets/images/homepage.png)
 
 ### Adjustable Colour Controls
-![Adjustable Colour Controls](assets/images/interface.png)
+![Adjustable Colour Controls](colour-palette-generator/assets/images/interface.png)
 
 ### WCAG Contrast Checker
-![Contrast Checker](assets/images/interface%281%29.png)
+![Contrast Checker](colour-palette-generator/assets/images/interface%281%29.png)
 
 ### Additional Interface Features
-![Additional Features](assets/images/interface%282%29.png)
+![Additional Features](colour-palette-generator/assets/images/interface%282%29.png)
 
 
 ## 🛠️ Technologies Used
