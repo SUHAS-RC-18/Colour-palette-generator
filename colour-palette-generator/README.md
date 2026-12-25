@@ -30,6 +30,7 @@ https://colour-palette-generator18.netlify.app/
 - Keyboard shortcuts:
   - `Space` – Generate a new palette.
   - `L` – Lock or unlock all colours.
+ - These shortcuts make palette generation and colour locking faster and easier.
 - Offline support using a Service Worker.
 - Responsive design for mobile, tablet and desktop.
 
