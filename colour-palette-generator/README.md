@@ -2,9 +2,11 @@
 
 **ColourCraft** is a responsive web-based colour palette generator that helps users create, customise, save and export beautiful colour combinations.
 
+
 ## 🌐 Live Demo
 
-https://colour-palette-generator18.netlify.app/
+- **Primary Deployment (Netlify):** https://colour-palette-generator18.netlify.app/
+- **Backup Deployment (Vercel):** https://colour-palette-generator-colour-pal.vercel.app/
 
 ## ✨ Features
 
