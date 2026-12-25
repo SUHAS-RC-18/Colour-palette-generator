@@ -1,19 +1,106 @@
-# Colour Palette Generator
+# 🎨 ColourCraft – Colour Palette Generator
 
-A beginner-friendly colour palette generator built with HTML5, CSS3 and Vanilla JavaScript.
+**ColourCraft** is a responsive web-based colour palette generator that helps users create, customise, save and export beautiful colour combinations.
 
-## Run locally
-1. Open this folder in Visual Studio Code.
-2. Open `index.html` with Live Server, or open it directly in a browser.
-3. Select **Generate Palette** to create five random colours.
+## 🌐 Live Demo
 
-## Project structure
-- `index.html` – main page
-- `css/` – styles and responsive layout
-- `js/` – JavaScript functionality
-- `assets/` – images, icons and fonts
-- `data/` – project data
-- `pages/` – additional pages (if needed)
+https://colour-palette-generator18.netlify.app/
 
-## Author
-SUHAS R C
+## ✨ Features
+
+- Generate five harmonious colours at once.
+- Five colour harmony modes:
+  - Analogous
+  - Complementary
+  - Triadic
+  - Tetradic
+  - Monochromatic
+- Adjust Hue, Saturation and Brightness.
+- Lock individual colours while generating palettes.
+- Copy HEX, RGB and HSL colour codes.
+- Generate 11 shades and tints.
+- WCAG contrast checker for colour accessibility.
+- Colour blindness previews:
+  - Protanopia
+  - Deuteranopia
+  - Tritanopia
+- Save, rename, reload and delete palettes.
+- Export palettes as CSS, JSON and PNG.
+- Generate shareable palette links.
+- Keyboard shortcuts:
+  - `Space` – Generate a new palette.
+  - `L` – Lock or unlock all colours.
+- Offline support using a Service Worker.
+- Responsive design for mobile, tablet and desktop.
+
+## 🛠️ Technologies Used
+
+- HTML5
+- CSS3
+- Vanilla JavaScript
+- Local Storage
+- Service Workers
+- HTML Canvas API
+
+## 📁 Project Structure
+
+```text
+colour-palette-generator/
+│
+├── index.html
+├── sw.js
+│
+├── css/
+│   ├── style.css
+│   └── responsive.css
+│
+├── js/
+│   ├── app.js
+│   ├── storage.js
+│   └── ui.js
+│
+├── assets/
+│   ├── images/
+│   ├── icons/
+│   └── fonts/
+│
+├── data/
+├── pages/
+│
+├── README.md
+├── .gitignore
+├── netlify.toml
+└── vercel.json
+```
+
+## 🚀 How to Run the Project
+
+1. Clone or download this repository.
+2. Open the project folder in Visual Studio Code.
+3. Open `index.html` using the Live Server extension.
+4. The ColourCraft website will open in your browser.
+
+## 📱 Responsive Design
+
+The website is designed to work on different screen sizes:
+
+- Mobile: 375px
+- Tablet: 768px
+- Laptop: 1024px
+- Desktop: 1440px
+
+## 💾 Data Storage
+
+Saved palettes are stored in the browser using Local Storage. The application also uses a Service Worker to support offline access after the required files have been cached.
+
+## 👨‍💻 Developer
+
+**Name:** SUHAS R C
+
+**Project:** ColourCraft – Colour Palette Generator
+
+**Category:** Design Tool
+
+## 📄 License
+
+This project was developed for educational purposes.
