@@ -34,11 +34,20 @@ https://colour-palette-generator18.netlify.app/
 - Offline support using a Service Worker.
 - Responsive design for mobile, tablet and desktop.
 
+
 ## 📸 Screenshots
 
 ### Home Page
-
 ![ColourCraft Home Page](assets/images/homepage.png)
+
+### Adjustable Colour Controls
+![Adjustable Colour Controls](assets/images/interface.png)
+
+### WCAG Contrast Checker
+![Contrast Checker](assets/images/interface%281%29.png)
+
+### Additional Interface Features
+![Additional Features](assets/images/interface%282%29.png)
 
 
 ## 🛠️ Technologies Used
