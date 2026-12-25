@@ -1,0 +1,31 @@
+@media (max-width: 768px) {
+    .palette {
+        grid-template-columns: 1fr;
+        margin: 15px;
+    }
+
+    .swatch {
+        min-height: 110px;
+    }
+
+    .hero h2 {
+        font-size: 24px;
+    }
+
+    .header h1 {
+        font-size: 27px;
+    }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+    .palette {
+        min-height: 280px;
+    }
+}
+
+@media (min-width: 1440px) {
+    .palette {
+        max-width: 1400px;
+        margin: 20px auto;
+    }
+}

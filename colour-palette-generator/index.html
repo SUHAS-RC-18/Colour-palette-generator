@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Generate beautiful colour palettes easily.">
+    <title>Colour Palette Generator</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <header class="header">
+        <h1>ColourCraft</h1>
+        <p>Create beautiful colour combinations</p>
+    </header>
+    <main>
+        <section class="hero">
+            <h2>Find Your Perfect Colours</h2>
+            <p>Generate, explore and save beautiful colour palettes.</p>
+            <button id="generate-btn">Generate Palette</button>
+            <div class="harmony-control">
+    <label for="harmony">Choose Colour Harmony:</label>
+
+    <select id="harmony">
+        <option value="analogous">Analogous</option>
+        <option value="complementary">Complementary</option>
+        <option value="triadic">Triadic</option>
+        <option value="tetradic">Tetradic</option>
+        <option value="monochromatic">Monochromatic</option>
+    </select>
+</div>
+        </section>
+        <section class="palette-section">
+            <div class="palette" id="palette">
+
+    <div class="swatch">
+        <span class="hex-code">#F4A261</span>
+        <span class="rgb-code">RGB: 244, 162, 97</span>
+        <span class="hsl-code">HSL: 28, 87%, 67%</span>
+        <button class="lock-btn">🔓 Lock</button>
+    </div>
+
+    <div class="swatch">
+        <span class="hex-code">#2A9D8F</span>
+        <span class="rgb-code">RGB: 42, 157, 143</span>
+        <span class="hsl-code">HSL: 173, 58%, 39%</span>
+        <button class="lock-btn">🔓 Lock</button>
+    </div>
+
+    <div class="swatch">
+        <span class="hex-code">#E76F51</span>
+        <span class="rgb-code">RGB: 231, 111, 81</span>
+        <span class="hsl-code">HSL: 12, 76%, 61%</span>
+        <button class="lock-btn">🔓 Lock</button>
+    </div>
+
+    <div class="swatch">
+        <span class="hex-code">#264653</span>
+        <span class="rgb-code">RGB: 38, 70, 83</span>
+        <span class="hsl-code">HSL: 197, 37%, 24%</span>
+        <button class="lock-btn">🔓 Lock</button>
+    </div>
+
+    <div class="swatch">
+        <span class="hex-code">#E9C46A</span>
+        <span class="rgb-code">RGB: 233, 196, 106</span>
+        <span class="hsl-code">HSL: 42, 73%, 66%</span>
+        <button class="lock-btn">🔓 Lock</button>
+    </div>
+
+</div>
+   <!-- Colour Adjustment Controls -->
+<div class="adjust-section">
+    <h2>Adjust Your Colours</h2>
+    <p>Customise your palette using Hue, Saturation and Brightness.</p>
+
+    <div class="adjust-control">
+        <label for="hue-control">
+            Hue: <span id="hue-value">180</span>°
+        </label>
+        <input type="range" id="hue-control" min="0" max="359" value="180">
+    </div>
+
+    <div class="adjust-control">
+        <label for="saturation-control">
+            Saturation: <span id="saturation-value">70</span>%
+        </label>
+        <input type="range" id="saturation-control" min="0" max="100" value="70">
+    </div>
+
+    <div class="adjust-control">
+        <label for="brightness-control">
+            Brightness: <span id="brightness-value">50</span>%
+        </label>
+        <input type="range" id="brightness-control" min="0" max="100" value="50">
+    </div>
+
+    <button id="apply-adjustments-btn">Apply Adjustments</button>
+</div>
+    <!-- Shades and Tints Section -->
+<div class="shades-section">
+
+    <h2>Shades & Tints Generator</h2>
+
+    <p>Explore 11 variations of your selected colour.</p>
+
+    <button id="shades-btn">
+        Generate Shades & Tints
+    </button>
+
+    <div id="shades-palette" class="shades-palette">
+    </div>
+<!-- WCAG Contrast Checker -->
+<div class="contrast-section">
+
+    <h2>WCAG Contrast Checker</h2>
+
+    <p>Check whether your text and background colours are accessible.</p>
+
+    <div class="contrast-controls">
+
+        <div>
+            <label for="text-color">Text Colour:</label>
+            <input type="color" id="text-color" value="#000000">
+        </div>
+
+        <div>
+            <label for="background-color">Background Colour:</label>
+            <input type="color" id="background-color" value="#FFFFFF">
+        </div>
+
+    </div>
+
+    <button id="check-contrast-btn">
+        Check Contrast
+    </button>
+
+    <div id="contrast-result">
+        <h3>Sample Text Preview</h3>
+        <p id="contrast-preview">
+            The quick brown fox jumps over the lazy dog.
+        </p>
+        <h3 id="contrast-ratio">Contrast Ratio: --</h3>
+        <p id="contrast-status">Choose colours to check accessibility.</p>
+    </div>
+
+</div>
+</div>
+<!-- Colour Blindness Preview -->
+<div class="blindness-section">
+
+    <h2>Colour Blindness Preview</h2>
+
+    <p>See how your colour palette appears with different types of colour vision.</p>
+
+    <div class="blindness-controls">
+
+        <label for="blindness-type">Choose Vision Type:</label>
+
+        <select id="blindness-type">
+            <option value="normal">Normal Vision</option>
+            <option value="protanopia">Protanopia</option>
+            <option value="deuteranopia">Deuteranopia</option>
+            <option value="tritanopia">Tritanopia</option>
+        </select>
+
+        <button id="preview-blindness-btn">
+            Preview Colours
+        </button>
+
+    </div>
+
+    <div id="blindness-preview" class="blindness-preview">
+    </div>
+
+</div>
+<!-- Saved Palettes Section -->
+<div class="saved-section">
+
+    <h2>My Saved Palettes</h2>
+
+    <div class="save-controls">
+        <input
+            type="text"
+            id="palette-name"
+            placeholder="Enter palette name"
+        >
+
+        <button id="save-palette-btn">
+            Save Palette
+        </button>
+    </div>
+
+    <div id="saved-palettes">
+    </div>
+
+</div>
+<!-- Export Palette Section -->
+<div class="export-section">
+
+    <h2>Export Your Palette</h2>
+
+    <p>Download your favourite colour palette.</p>
+
+    <div class="export-buttons">
+        <button id="export-css-btn">Export CSS</button>
+        <button id="export-json-btn">Export JSON</button>
+        <button id="export-png-btn">Export PNG</button>
+    </div>
+
+</div>
+<div class="share-section">
+    <h2>Share Your Palette</h2>
+    <p>Share your favourite colours with others.</p>
+    <button id="share-palette-btn">Generate Share Link</button>
+    <input type="text" id="share-link" readonly placeholder="Your share link will appear here">
+</div>
+        </section>
+    </main>
+    <footer><p>ColourCraft | Designed by SUHAS R C</p></footer>
+    <script src="js/app.js"></script>
+</body>
+</html>
